@@ -6,6 +6,7 @@ cc_library(
   HDRS
     qwen2_attention.h
     qwen2_vision_attention.h
+    qwen3_5_gated_delta_net.h
     rms_norm.h
     rotary_embedding.h
     rotary_embedding_util.h
@@ -23,6 +24,7 @@ cc_library(
   SRCS
     qwen2_attention.cpp
     qwen2_vision_attention.cpp
+    qwen3_5_gated_delta_net.cpp
     rms_norm.cpp
     rotary_embedding.cpp
     rotary_embedding_util.cpp
